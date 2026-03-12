@@ -1,0 +1,6 @@
+a=int(input("enter a value :"))
+b=int(input("Enter b value :"))
+c=int(input("Enter c value :"))
+print("a=",a) 
+print("b=" ,b) 
+print("c=",c)
